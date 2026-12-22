@@ -3,3 +3,4 @@ pyTelegramBotAPI
 requests
 feedparser
 mutagen
+Pillow
